@@ -1,5 +1,4 @@
-# Single Page Applications built using knockout-spa
-New entries welcome - feel free to add your app here.
+**New entries welcome - feel free to add your app(s) here.**
 
 ## RentEver - Social Rental Marketplace
 http://rentever.com
