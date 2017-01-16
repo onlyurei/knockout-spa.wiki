@@ -8,3 +8,9 @@ https://onlyurei.github.io/todomvc-knockout-spa
 
 ## Britannica ImageQuest
 http://quest.eb.com
+
+## Tire Size Calculator
+https://itunes.apple.com/us/app/id599384920
+
+## Transit Master - Chicago CTA
+https://itunes.apple.com/us/app/id638601183
