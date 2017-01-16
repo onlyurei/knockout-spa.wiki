@@ -1,16 +1,16 @@
 **New entries welcome - feel free to add your app(s) here.**
 
-## RentEver - Social Rental Marketplace
+### RentEver - Social Rental Marketplace
 http://rentever.com
 
-## TodoMVC - Knockout-SPA
+### TodoMVC - Knockout-SPA
 https://onlyurei.github.io/todomvc-knockout-spa
 
-## Britannica ImageQuest
+### Britannica ImageQuest
 http://quest.eb.com
 
-## Tire Size Calculator
+### Tire Size Calculator
 https://itunes.apple.com/us/app/id599384920
 
-## Transit Master - Chicago CTA
+### Transit Master - Chicago CTA
 https://itunes.apple.com/us/app/id638601183
