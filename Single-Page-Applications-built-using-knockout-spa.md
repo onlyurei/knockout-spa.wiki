@@ -4,7 +4,7 @@
 http://rentever.com
 
 ### TodoMVC - Knockout-SPA
-https://onlyurei.github.io/todomvc-knockout-spa
+https://github.com/onlyurei/todomvc-knockout-spa
 
 ### Britannica ImageQuest
 http://quest.eb.com
